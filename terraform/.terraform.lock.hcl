@@ -2,24 +2,24 @@
 # Manual edits may be lost in future updates.
 
 provider "registry.terraform.io/aminueza/minio" {
-  version     = "3.45.1"
-  constraints = "3.45.1"
+  version     = "3.47.0"
+  constraints = "3.47.0"
   hashes = [
-    "h1:C2Ixb+RsAppsn/kJhDHo7kBO2umDPTTMJYi4cLAfJQI=",
-    "h1:z8DtybZW6MBiGFFVZL/k+5h94eL826K2ywdwsaw195Q=",
-    "zh:1a08a24e732c20ad3e6c62e4cc2f94ad9c0bb6bf066d988db12edc21118e05ae",
-    "zh:1cd965b960fdce9d27e3a1cd02c53124aacd49fdb62852189a0b2687eef2edc7",
-    "zh:29de0a5c6231c205ceba9b73d190f53ab542fe44c935a988af679f0546e62e4d",
-    "zh:2fb4256d5471f67339a3725813607c3ebd3ce44bbbd69ba356f44392efc8a0f0",
-    "zh:32f6368aef26d50343af8606d2ecc8e6d8f44ab3896f6982e3d2b2421128361d",
-    "zh:34e5c0e72a89b6eb6ea4d6fa20d4b34b20336fb8742bc0bf6d28700d22669c2e",
-    "zh:5c39d7003b0fb5269fbee1f4f6064e177270c298b9e1800754cb829351e75cac",
-    "zh:8efe834a1c993fa4bc451f186eae9ed73d7e371709c1105fa13b8575fc04e1b2",
-    "zh:9b330a9df4f5e7d9c5797d52e5ad80ad0b1255d565d782c03e8fd578b3350d30",
-    "zh:a0fba4870d6f03b8b944e703d817e280c071380adb191e101721326e1b6aa279",
-    "zh:a3161194c62d03330c2c12ff357372a79edafeeed4d7b4aeaedd21c7d16f6701",
-    "zh:c6148026f0f1505806f4da872a702787e4de78e7a5e360f265aab458da5e23b3",
-    "zh:e7e6ded2dc6f091473ef9847779d2da3b547f543df363acd5ae2d7daac3c525f",
+    "h1:c3rzLlVIaLIylnZoILCPBIt3Y6p/YTGii6IhtF0xqgw=",
+    "h1:iniOwJL/XXb5pMAyuvuUWWIX/LPBZ9nze/kaMafgctA=",
+    "zh:2e5fc098b42a276e8d3745496f7c03ff02e8097ff22a015cec71b0ffa1895fcf",
+    "zh:3209302caf1ecef19175308bab342b423a7292d4c6957fb4195aea1176e9e724",
+    "zh:419486694c0bfaa031fcefea9ede8c6029069489c762e84677e005a5e6d1c2fa",
+    "zh:51442b414a13c82b37c84f5baa2d0a9c95e51ce423cd83b70fb0fc25bc166ece",
+    "zh:5a9e77c24a43e07bd56ee734fe787dbf1e8a87bf7fc0df3c891dbaca90511633",
+    "zh:5e7490c4b6691aaea6c76c02df5d303b22e0598ab6da20e0932dea82a0cff013",
+    "zh:6252372e16e4141bd78be08f7c63268621b8674aa03696737f36563914e3d74e",
+    "zh:6d53fdd4e58d94813aaeea0f6c3d4e6f4e02879082bb2ae976bcc21086f1ee70",
+    "zh:70511bbd0ef0734ec29ef97e9bb241b51cac1a458f04e6cfe3d8ce9499b9a96b",
+    "zh:a2ae30be71aaa95346d743506f1520b56991f34dc371832cb4478288e9756461",
+    "zh:a87af50f01225b5f8a3ed5dc7f094eb4a67e771814f151f4d139f341f834fc52",
+    "zh:acfa32171752c5434e49929b6b70fef94372f805b9268aa10e197bfb2fc0d6b8",
+    "zh:fa9aa150d68dafe7bc6a887500b64e17e542d300379f8f9ea6cf0591b34e3347",
   ]
 }
 

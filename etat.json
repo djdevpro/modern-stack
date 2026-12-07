@@ -1,7 +1,7 @@
 {
-  "sha": "1d9640b130f40e389d80fed862db6a2dfd12ba6a",
+  "sha": "c0c8ae84adb984171da1363849f94db060cc76d8",
   "resultat": "succes",
-  "message": "Rien à déployer : aucun fichier de stack/ modifié",
-  "details": "",
-  "date": "2026-11-30T04:25:42Z"
+  "message": "1 fichier(s) de stack/ déployé(s)",
+  "details": "stack/compose.yaml",
+  "date": "2026-12-07T14:17:38Z"
 }

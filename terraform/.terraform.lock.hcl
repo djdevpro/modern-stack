@@ -2,24 +2,24 @@
 # Manual edits may be lost in future updates.
 
 provider "registry.terraform.io/aminueza/minio" {
-  version     = "3.45.1"
-  constraints = "3.45.1"
+  version     = "3.48.2"
+  constraints = "3.48.2"
   hashes = [
-    "h1:C2Ixb+RsAppsn/kJhDHo7kBO2umDPTTMJYi4cLAfJQI=",
-    "h1:z8DtybZW6MBiGFFVZL/k+5h94eL826K2ywdwsaw195Q=",
-    "zh:1a08a24e732c20ad3e6c62e4cc2f94ad9c0bb6bf066d988db12edc21118e05ae",
-    "zh:1cd965b960fdce9d27e3a1cd02c53124aacd49fdb62852189a0b2687eef2edc7",
-    "zh:29de0a5c6231c205ceba9b73d190f53ab542fe44c935a988af679f0546e62e4d",
-    "zh:2fb4256d5471f67339a3725813607c3ebd3ce44bbbd69ba356f44392efc8a0f0",
-    "zh:32f6368aef26d50343af8606d2ecc8e6d8f44ab3896f6982e3d2b2421128361d",
-    "zh:34e5c0e72a89b6eb6ea4d6fa20d4b34b20336fb8742bc0bf6d28700d22669c2e",
-    "zh:5c39d7003b0fb5269fbee1f4f6064e177270c298b9e1800754cb829351e75cac",
-    "zh:8efe834a1c993fa4bc451f186eae9ed73d7e371709c1105fa13b8575fc04e1b2",
-    "zh:9b330a9df4f5e7d9c5797d52e5ad80ad0b1255d565d782c03e8fd578b3350d30",
-    "zh:a0fba4870d6f03b8b944e703d817e280c071380adb191e101721326e1b6aa279",
-    "zh:a3161194c62d03330c2c12ff357372a79edafeeed4d7b4aeaedd21c7d16f6701",
-    "zh:c6148026f0f1505806f4da872a702787e4de78e7a5e360f265aab458da5e23b3",
-    "zh:e7e6ded2dc6f091473ef9847779d2da3b547f543df363acd5ae2d7daac3c525f",
+    "h1:bO7ep6NvoctiCwRMXa2x1JXCal0eSEz8TTH4EGcR24c=",
+    "h1:dzE0VB8FSgp3Sgyv1ncvkdaY61WfUTVOMOvgJgEVhjI=",
+    "zh:06403926b60c925ec0c2f43fb657afcde93c0686a68c9b48a52ffb46910fa9a7",
+    "zh:2ddc93e6358c81bcdb151e29decb4c669d44eaf527313e8f053773a67193f9e7",
+    "zh:4cd0f76642440c5efceaafab3fbea576614d4b0c8f84decd587284de2ce11c0d",
+    "zh:76239e32b07f522ce3d6191eecb3c487e77a032bed0838f83207092c5e9e39ff",
+    "zh:799bfe5e9ffada1748a9b68521e2a373c8e8fab859aa1b695323e725b91cd2d1",
+    "zh:7d85cc38c8e7bbc66f69103d1abdfba9bcd305b3a00c18dfc27f865dc98bc9b4",
+    "zh:832ddaa59032a38004506bca399a899411e48257ef33a1682180c846ebf8f52d",
+    "zh:91738a566dcaef3cf82d4c7053ffb3177c136c2f61e622d09aae73c2dde83b36",
+    "zh:923b4ec112e874502b811456e558391b473eede3d0d2b48792f193dee25f1294",
+    "zh:96cf5ae480b8d63b375590f0a4033ce3ea77cb5c7819cd9a3fb9ad5b3713a0d2",
+    "zh:aaa2278cde95861c04c6b05576442360c38822a1e24200743d98e9e5105e04f6",
+    "zh:decd6bbcf295a3e95923762d1d594439c3c649c34a85aa8461f67f2c0dff04c2",
+    "zh:f7600090bab360b610ac441ca1fdf9e9105547a0704480c77a3d506e0b99c2b1",
   ]
 }
 

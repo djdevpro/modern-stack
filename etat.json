@@ -1,7 +1,7 @@
 {
-  "sha": "bb53961feea59e42b9d6cd42f90b20034e958af7",
-  "resultat": "succes",
-  "message": "Rien à déployer : aucun fichier de stack/ modifié",
-  "details": "",
-  "date": "2026-12-21T04:20:43Z"
+  "sha": "29ee799e961b585d38bce452f0b0dff3cd1e9612",
+  "resultat": "echec",
+  "message": "deploie-prod.sh a échoué",
+  "details": " c722b478253b Extracting 1B\n c722b478253b Extracting 1B\n c722b478253b Extracting 1B\n c722b478253b Extracting 2B\n c722b478253b Extracting 2B\n c722b478253b Extracting 2B\n c722b478253b Pull complete 0B\n 4c9331f71f83 Extracting 1B\n 4c9331f71f83 Extracting 1B\n 4c9331f71f83 Extracting 1B\n 4c9331f71f83 Extracting 1B\n 4c9331f71f83 Extracting 1B\n 4c9331f71f83 Extracting 1B\n 4c9331f71f83 Extracting 1B\n 4c9331f71f83 Extracting 1B\n 4c9331f71f83 Extracting 1B\n 4c9331f71f83 Extracting 1B\n 4c9331f71f83 Extracting 1B\n d4e3e97f12ac Pull complete 0B\n 4c9331f71f83 Pull complete 0B\n Image quay.io/keycloak/keycloak:26.8.4@sha256:787cf57bff6f1b363a17e15bb87e08b9807159c67c22dc643cf794b740157504 Pulled \n Container tout-en-un-voxel-1 Running \n Container tout-en-un-keycloak-db-1 Running \n Container tout-en-un-stalwart-1 Running \n Container tout-en-un-prometheus-1 Running \n Container tout-en-un-grafana-1 Running \n Container tout-en-un-keycloak-1 Recreate \n Container tout-en-un-keycloak-1 Recreated \n Container tout-en-un-keycloak-db-1 Waiting \n Container tout-en-un-keycloak-db-1 Healthy \n Container tout-en-un-keycloak-1 Starting \n Container tout-en-un-keycloak-1 Started \n Image ghcr.io/djdevpro/tabula-module@sha256:5e2af3e7470a4d381c806ed928dc78f696075e08afbcc330ba34a1e59cd59cde Pulling \n Image ghcr.io/djdevpro/tabula-web@sha256:8a1c9a98eadea73da13d6eb2618f30d34a171187f935f1d74671314948e37030 Pulling \n Image ghcr.io/djdevpro/tabula-manager@sha256:f4c7de5212f7f3663acce9243614ab7cb2331a3838b0d5a61184222c35679c50 Pulling \n Image ghcr.io/djdevpro/tabula-web@sha256:8a1c9a98eadea73da13d6eb2618f30d34a171187f935f1d74671314948e37030 Error error from registry: denied\n Image ghcr.io/djdevpro/tabula-manager@sha256:f4c7de5212f7f3663acce9243614ab7cb2331a3838b0d5a61184222c35679c50 Interrupted \n Image ghcr.io/djdevpro/tabula-module@sha256:5e2af3e7470a4d381c806ed928dc78f696075e08afbcc330ba34a1e59cd59cde Interrupted \nError response from daemon: error from registry: denied\nError response from daemon: error from registry: denied",
+  "date": "2026-12-22T04:10:52Z"
 }
